@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  .glass-nav {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .hero-pattern {
+    background-color: #1e293b;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAHw2ThagKU9uKuJJnw03oWJuViBwF5z8kKioAZ0gpOGJKzLSrmpw2VP_cOnq9hQIuHBikGrNFi8_aDOQ19DhzK4waU-s-rmof9bZm8umh-ai8muCNtTame0DePXIZ8CoCFWbXCTeoj0EZI6LBXpTVBa8Xw5vaTWCkAq98BMr3bdB8o7NdQZPg6urRzq2QhjYybdyb8L_UnyUI1kJ6UoiWIY6M43dsbjw42zetyn0p2JFnUn82PzReM22Sj7swG0JCqeufhoM-7CSr3);
+  }
+}
